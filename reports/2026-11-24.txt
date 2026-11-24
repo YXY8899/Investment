@@ -1,0 +1,47 @@
+📊 DAILY PORTFOLIO REPORT
+Tue 24 Nov 2026 — Pre-market
+
+──────────────────────
+
+🔵 NVDA — HOLD  [Medium Confidence]
+Price: $165.05  |  Your cost: $209.00
+P&L: -$219.75 (-21.0%)  |  Held: 172 days
+Analyst: Moderate Buy (34 analysts) | Target: $247.35 → +49.9% upside
+https://www.benzinga.com/quote/NVDA/price-targets
+Moat: CUDA software lock-in + AI data-center GPU leadership
+Trend: Below 50d MA ($206.08) and 200d MA ($203.24) | RSI 42.9 | MACD bearish but histogram narrowing | Volume 776M vs ~171M avg (4.5x, very high) | 1d +31.5%, 5d +5.7%, 1m -21.8%
+News: Nvidia surges 31% as board reinstates Jensen Huang as CEO, adding ~$1T in value — Motley Fool, 23 Nov 2026
+https://www.fool.com/coverage/stock-market-today/2026/11/23/stock-market-today-nov-23-nvidia-surges-31-adding-nearly-usd1-trillion-in-market-value-as-jensen-huang-reclaims-ceo-role/
+Why: 5 of 8 hold signals (RSI healthy, Buy consensus, ~50% upside, Q3 beat-and-raise with revenue doubling, moat intact) and 0 sell signals; it is still below both MAs with a bearish MACD. The reported SEC accounting probe (Reuters, 20 Nov) is unresolved and is the key risk to watch.
+Stop-loss: Reassess if price falls below $163.40 (formula capped at 1% under price; 8% floor $151.85)
+Take-profit: Consider taking profit above $247.35 (analyst mean target)
+
+──────────────────────
+
+🔵 IONQ — HOLD  [Medium Confidence]
+Price: $23.34  |  Your cost: $54.00
+P&L: -$919.80 (-56.8%)  |  Held: 153 days
+Analyst: Moderate Buy (N/A count) | Target: $60.23 → +158.1% upside
+https://www.defenseworld.net/2026/11/23/ionq-inc-ionq-shares-sold-by-fifth-third-bancorp.html
+Moat: Trapped-ion quantum IP + acquisition-built full-stack platform
+Trend: Below 50d MA ($34.60) and 200d MA ($40.85) | RSI 36.5 | MACD bearish | Volume 26.2M vs ~23.2M avg (normal) | 1d +12.6%, 5d -11.8%, 1m -25.4% | near 52w low $20.51
+News: CFO/COO Inder Singh exits effective immediately; Gary Merrill named CFO — IonQ IR, 13 Nov 2026
+https://investors.ionq.com/news/news-details/2026/IonQ-Announces-Executive-Leadership-Evolution/default.aspx
+Why: 5 of 8 hold signals (Q3 revenue +336% YoY, FY guide raised to $505-515M, $1.2B backlog, Buy consensus, large upside) against half an S6 sell signal: the 5-day drop over 8% was sector-wide in the AI/tech rout and partly recovered Monday. The trend is still firmly down, and the position is your largest drag.
+Stop-loss: Reassess if price falls below $23.11 (formula capped at 1% under price; 8% floor $21.47)
+Take-profit: Consider taking profit above $60.23 (analyst mean target)
+
+──────────────────────
+
+💼 PORTFOLIO SUMMARY
+Total value:    $1,525.45
+Total P&L:      -$1,139.55 (-42.8%)
+Concentration: none flagged (NVDA Semiconductors 54.1%, IONQ Quantum Computing 45.9%). Both are high-beta AI/tech names that fell together last week.
+Macro regime:   Volatile and leaning risk-off. The Fed (Chair Warsh) is in a hiking cycle with a December hike priced in. Monday's +6.5% Nasdaq relief rally followed a 6-week AI selloff.
+
+📅 THIS WEEK AHEAD
+- Wed 25 Nov: October PCE inflation + Q3 GDP second estimate (8:30 ET), a key input for the 9 Dec FOMC
+- Thu 26 Nov: US markets closed (Thanksgiving); Fri 27 Nov half-day session
+- Ongoing: SEC probe of NVDA accounting, and whether Monday's rally holds or reverses
+
+✅ No action needed today
