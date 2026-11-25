@@ -1,0 +1,46 @@
+📊 DAILY PORTFOLIO REPORT
+Wed 25 Nov 2026 — Pre-market
+
+──────────────────────
+
+🔵 NVDA — HOLD  [Medium Confidence]
+Price: $155.38  |  Your cost: $209.00
+P&L: -$268.10 (-25.7%)  |  Held: 173 days
+Analyst: Buy (62 analysts) | Target: $247 → +59.2% upside
+https://www.benzinga.com/quote/NVDA/price-targets
+Moat: CUDA ecosystem + AI data-center leadership (Q3 rev $115.8B, +103% YoY; Q4 guide $130B)
+Trend: Below 50-DMA $204.95 and 200-DMA $203.07 | RSI 39 | MACD bearish but histogram narrowing | Vol 2.1x avg | -5.9% Tue, -28% 1M
+News: Board reinstates Jensen Huang as CEO, stock +31% Mon then -5.9% Tue — Al Jazeera, 24 Nov
+https://www.aljazeera.com/economy/2026/11/24/nvidia-stock-cools-after-huangs-return-driven-surge
+Why: 0 sell signals, 5 of 8 hold signals (RSI neutral, Buy consensus, big upside to target, Huang back, Q3 beat-and-raise). Trend is broken below both MAs and the FBI review of Huang is still open, so confidence is only Medium.
+Stop-loss: Reassess if price falls below $142.95 (8% floor; the 50-DMA rule gives $200.85, which is above today's price)
+Take-profit: Consider taking profit above $247 (analyst mean target)
+
+──────────────────────
+
+🔵 IONQ — HOLD  [Low Confidence]
+Price: $22.40  |  Your cost: $54.00
+P&L: -$948.00 (-58.5%)  |  Held: 154 days
+Analyst: Moderate Buy (15 analysts) | Target: $60.23 → +168.9% upside (recent cuts: Needham $48, BofA $50)
+https://www.marketbeat.com/stocks/NYSE/IONQ/forecast/
+Moat: Trapped-ion quantum tech + SkyWater foundry; $1.2B backlog, $3.7B pro forma cash
+Trend: Far below 50-DMA $34.30 and 200-DMA $40.79 | RSI 35 | MACD bearish | Vol 0.8x avg | -9.8% 5D, -27% 1M
+News: CFO Inder Singh steps down effective immediately, stock -6.4% — HeyGoTrade, 13 Nov
+https://www.heygotrade.com/en/news/ionq-ionq-stock-news-november-16-2026/
+Why: 1 sell signal (S6: -9.8% in 5 days, though it bounced +12.6% on Mon) and 4 of 8 hold signals. Q3 beat-and-raise (FY26 guide $505-515M) supports holding, but losses are widening, dilution is heavy, and the downtrend is intact, so this is borderline.
+Stop-loss: Reassess if price falls below $20.61 (8% floor, at the 52-week low of $20.51; the 50-DMA rule gives $33.62, above price)
+Take-profit: Consider taking profit above $60.23 (analyst mean target)
+
+──────────────────────
+
+💼 PORTFOLIO SUMMARY
+Total value:    $1,448.90
+Total P&L:      -$1,216.10 (-45.6%)
+Macro regime:   Risk-off. The S&P 500 is in a correction (more than 10% below its October high), tech fell 12.2% last week, and markets price about 90% odds of a 25bp Fed rate hike in December.
+
+📅 THIS WEEK AHEAD
+- Wed 25 Nov: October PCE/core PCE inflation + Fed Beige Book (2 PM ET)
+- Thu 26 Nov: market closed (Thanksgiving); Fri 27 Nov: early 1 PM ET close
+- Dec 8-9 FOMC: rate hike priced in; Waller has floated 50bp
+
+✅ No action needed today
