@@ -1,0 +1,46 @@
+📊 DAILY PORTFOLIO REPORT
+Fri 27 Nov 2026 — Pre-market (US early close 1 PM ET)
+
+──────────────────────
+
+🔵 NVDA — HOLD  [Low Confidence]
+Price: $149.30  |  Your cost: $209.00
+P&L: -$298.50 (-28.6%)  |  Held: 175 days
+Analyst: Buy (44 analysts: 30 Buy/13 Hold/1 Sell) | Target: $251 → +68.1% upside
+https://www.fxleaders.com/news/2026/11/24/nvidia-nvda-stock-forecast-sec-probe-ceo-uncertainty/
+Moat: CUDA ecosystem lock-in for AI compute
+Trend: Below 50-day MA ($203.65) and 200-day MA ($202.87). RSI 37.5. MACD bearish (-16.9 vs -16.2) but histogram narrowing. Volume normal (360M vs 337M 20-day avg). -3.9% on 25 Nov, -1.1% 5-day, -31.5% 1-month.
+News: Board reinstates Jensen Huang as CEO (stock +31.5%) after his 12 Nov exit; Reuters-reported SEC accounting probe still unresolved — CNBC, 23 Nov
+https://www.cnbc.com/2026/11/23/anthropic-nvidia-shares.html
+Why: 1 sell signal (S4: open SEC accounting probe) vs 4 hold signals (RSI neutral, Buy consensus, 68% upside, moat intact). Q3 FY27 beat strongly ($115.8B rev, +103% YoY; Q4 guide $130B) and the CEO is back, so judgement says hold. The SEC probe is the key risk.
+Stop-loss: Reassess if price falls below $137.36 (8% floor). The 50-day MA level ($199.58) is already breached.
+Take-profit: Consider taking profit above $251 (analyst mean target)
+
+──────────────────────
+
+🔵 IONQ — HOLD  [Low Confidence]
+Price: $23.54  |  Your cost: $54.00
+P&L: -$913.80 (-56.4%)  |  Held: 156 days
+Analyst: Moderate Buy (MarketBeat consensus) | Target: $60.23 → +155.9% upside (recent cuts: Needham $48, BofA $50, Cantor $60)
+https://www.defenseworld.net/2026/11/25/cibc-world-market-inc-sells-71632-shares-of-ionq-inc-ionq.html
+Moat: trapped-ion quantum tech lead + $3.7B cash
+Trend: Below 50-day MA ($34.04) and 200-day MA ($40.73). RSI 38.3. MACD bearish (-3.15 vs -2.71). Volume normal (22.9M vs 23.7M 20-day avg). +5.1% on 25 Nov, +0.3% 5-day, -28.6% 1-month. 52-week low $20.28.
+News: CFO Inder Singh steps down effective immediately; new CFO starts 3 Dec — HeyGoTrade, 13 Nov
+https://www.heygotrade.com/en/news/ionq-ionq-stock-news-november-16-2026/
+Why: 1 sell signal (S4: abrupt CFO exit plus $2B equity dilution) vs 3 hold signals (RSI neutral, Buy consensus, large upside). Record Q3 revenue ($173.8M) and raised FY guide ($505-515M) keep the thesis alive, but the trend is firmly down.
+Stop-loss: Reassess if price falls below $21.66 (8% floor, near 52-week low). The 50-day MA level ($33.36) is already breached.
+Take-profit: Consider taking profit above $60.23 (analyst mean target)
+
+──────────────────────
+
+💼 PORTFOLIO SUMMARY
+Total value:    $1,452.70
+Total P&L:      -$1,212.30 (-45.5%)
+Macro regime:   Risk-off. Hot October inflation and strong jobs data have markets fully pricing a December Fed rate hike, and the Nasdaq is in a ~12% correction led by AI names.
+
+📅 THIS WEEK AHEAD
+- Mon 30 Nov - Fri 4 Dec: AI/semis volatility after the Nvidia CEO saga; watch for SEC probe headlines
+- Thu 3 Dec: New IonQ CFO starts
+- Fri 4 Dec: November jobs report, the last big input before the 8-9 Dec FOMC (hike expected; 10 Dec CPI)
+
+✅ No action needed today. Both stops are close (NVDA $137.36, IONQ $21.66), so reassess promptly if they break.
