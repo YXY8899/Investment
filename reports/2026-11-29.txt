@@ -1,0 +1,47 @@
+📊 DAILY PORTFOLIO REPORT
+Sun 29 Nov 2026 — Weekend edition (data as of Fri 27 Nov close)
+
+──────────────────────
+
+🔵 NVDA — HOLD  [Medium Confidence]
+Price: $150.49  |  Your cost: $209.00
+P&L: -$292.55 (-28.0%)  |  Held: 177 days
+Analyst: Buy/Strong Buy (44 analysts) | Target: $232.59 → +54.6% upside
+https://www.tipranks.com/stocks/nvda/forecast
+Moat: CUDA software lock-in + AI data-center GPU dominance
+Trend: Below 50D ($202.28) and 200D ($202.68) MA; RSI 38; MACD flat, near a bullish cross; volume normal (half day); -30% over 1M, +3.1% over 5D
+News: Huang reinstated as CEO 11 days after resigning; SEC accounting probe and other inquiries still open — CNBC, 24 Nov
+https://cnbc.com/2026/11/24/nvidia-jensen-huang-ceo-return.html
+Why: 6 of 9 hold signals (RSI healthy, MACD turning, Buy consensus, 55% upside, moat intact) and no sell signals; Q3 revenue grew 103%. The SEC accounting probe (Reuters, 20 Nov) is the key risk. A confirmed restatement would trigger S4.
+Stop-loss: Reassess if price falls below $148.99 (capped 1% below price because the 50D MA sits above price; 8% floor $138.45)
+Take-profit: Consider taking profit above $232.59 (analyst mean target)
+
+──────────────────────
+
+🔵 IONQ — HOLD  [Low Confidence]
+Price: $24.97  |  Your cost: $54.00
+P&L: -$870.90 (-53.8%)  |  Held: 158 days
+Analyst: Buy (14 analysts) | Target: $62.27 → +149.4% upside
+https://247wallst.com/investing/2026/11/06/ionq-beat-and-raised-can-the-quantum-stock-buck-the-tech-selloff
+Moat: Trapped-ion quantum tech lead + $1.2B backlog
+Trend: Below 50D ($33.73) and 200D ($40.69) MA; RSI 42; MACD bearish but narrowing; volume low (half day); -23% over 1M, +10% over 5D
+News: CFO Inder Singh departs; Gary Merrill (ex-Commvault) named CFO from early Dec — IonQ IR, 16 Nov
+https://investors.ionq.com/news/news-details/2026/IonQ-Announces-Executive-Leadership-Evolution/default.aspx
+Why: 5 of 9 hold signals and no sell signals. Q3 revenue grew 336% and FY guidance was raised to $505-515M, but the stock is in a clear downtrend below both MAs, near its 52W low ($20.28). 5D bounce: +10%.
+Stop-loss: Reassess if price falls below $24.72 (capped 1% below price because the 50D MA sits above price; 8% floor $22.97)
+Take-profit: Consider taking profit above $62.27 (analyst mean target)
+
+──────────────────────
+
+💼 PORTFOLIO SUMMARY
+Total value:    $1,501.55
+Total P&L:      -$1,163.45 (-43.7%)
+Concentration:  No shared sector (NVDA semiconductors, IONQ quantum computing); both are high-beta AI/tech names
+Macro regime:   Relief rally (S&P +5.6% last week, best since Apr 2025) after a sharp November sell-off; hot October inflation keeps a December Fed rate hike on the table, so rate risk still weighs on growth stocks.
+
+📅 THIS WEEK AHEAD
+- Tue 1 Dec: ISM Manufacturing PMI (consensus 55.0)
+- Wed 2 Dec: ADP payrolls; Thu 3 Dec: ISM Services; Jensen Huang Senate testimony expected this week (date unconfirmed)
+- Fri 4 Dec: November jobs report (NFP ~80-90K expected); FOMC follows 8-9 Dec
+
+✅ No action needed today
