@@ -1,0 +1,46 @@
+📊 DAILY PORTFOLIO REPORT
+Mon 30 Nov 2026 — Pre-market
+
+──────────────────────
+
+🔵 NVDA — HOLD  [Medium Confidence]
+Price: $150.49  |  Your cost: $209.00
+P&L: -$292.55 (-28.0%)  |  Held: 178 days
+Analyst: Buy-leaning (44 analysts) | Target: $229.33 → +52.4% upside (TipRanks, 18 Nov; mean cut from ~$329 in Oct)
+https://www.tipranks.com/stocks/nvda/forecast
+Moat: CUDA software lock-in + AI data-center dominance (Q3 rev $115.8B, +103% YoY; Q4 guide $130B)
+Trend: Below 50D MA $202.28 and 200D MA $202.68 | RSI 38.1 | MACD -16.36 vs signal -16.27, nearly crossing up (neutral) | Volume normal (half-day) | Pre-market ~$149
+News: Huang reinstated as CEO 11 days after resigning over affair/security allegations; Nvidia "continues to cooperate with ongoing government investigations" — SEC 8-K, 23 Nov
+https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm
+Why: 0 sell signals and 5/8 hold signals (RSI, MACD, analyst rating, upside, moat); fundamentals beat-and-raise but price sits ~25% below both MAs. Governance risk is the key watch item — Huang testifies to House committees Tue and Senate Banking Thu; a reported (unconfirmed) SEC accounting probe would trigger S4 if confirmed.
+Stop-loss: Formula gives $198.23 (50D MA floor), already above price. Use $138.45 (-8%) as hard floor; 52w low $124.50 below that
+Take-profit: Consider taking profit above $229.33 (analyst mean target)
+
+──────────────────────
+
+🔵 IONQ — HOLD  [Low Confidence]
+Price: $24.97  |  Your cost: $54.00
+P&L: -$870.90 (-53.8%)  |  Held: 159 days
+Analyst: Buy (14 analysts: 1 Strong Buy, 11 Buy, 2 Hold) | Target: $62.27 → +149.4% upside (6 Nov; Cantor cut to $60)
+https://247wallst.com/investing/2026/11/06/ionq-beat-and-raised-can-the-quantum-stock-buck-the-tech-selloff
+Moat: Trapped-ion quantum leader, $1.2B backlog, ~$3.7B pro-forma cash
+Trend: Below 50D MA $33.73 and 200D MA $40.69 | RSI 42.0 | MACD -2.95 below signal -2.75 (bearish, improving) | Volume low (half-day) | +6.1% Fri
+News: CFO Inder Singh steps down effective immediately; Gary Merrill starts 3 Dec — 13 Nov
+https://www.heygotrade.com/en/news/ionq-ionq-stock-news-november-16-2026/
+Why: Only 4/8 hold signals and 0 strict sell signals: Q3 revenue +336% and FY guide raised to $505-515M, but operating loss widened to $433M, margins fell on the SkyWater foundry mix, and the $2B October raise diluted holders. Down 54% with weak trend — low-conviction hold, cut on a break of the 52w low.
+Stop-loss: Formula gives $33.06 (50D MA floor), already above price. Use $22.97 (-8%) as hard floor; 52w low $20.28
+Take-profit: Consider taking profit above $62.27 (analyst mean target)
+
+──────────────────────
+💼 PORTFOLIO SUMMARY
+Total value:    $1,501.55
+Total P&L:      -$1,163.45 (-43.7%)
+Concentration: none by sector (NVDA Semiconductors, IONQ Quantum Computing) — but both are high-beta AI/tech names
+Macro regime:   Risk-off tilt in a tightening cycle — after hot October inflation, markets price ~95% odds of a 25bp Fed hike on 9 Dec. AI stocks are bouncing after the Nasdaq's worst week since March 2020.
+
+📅 THIS WEEK AHEAD
+- Tue 1 Dec: ISM Manufacturing (expected); Huang closed-door House committee meeting
+- Thu 3 Dec: Huang public hearing, Senate Banking Committee
+- Fri 4 Dec: November jobs report (8:30 ET) — last big data before 9 Dec FOMC
+
+✅ No action needed today — but both positions are below their formula stop-levels. Review sizing before Thursday's hearing.
