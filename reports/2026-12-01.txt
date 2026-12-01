@@ -1,0 +1,46 @@
+📊 DAILY PORTFOLIO REPORT
+Tue 1 Dec 2026 — Pre-market
+
+──────────────────────
+
+🔵 NVDA — HOLD  [Medium Confidence]
+Price: $152.55  |  Your cost: $209.00
+P&L: -$282.25 (-27.0%)  |  Held: 179 days
+Analyst: Buy (34 analysts) | Target: $248.43 → +62.9% upside
+https://www.benzinga.com/quote/NVDA/price-targets
+Moat: CUDA software lock-in + AI data-center dominance
+Trend: Below 50D ($200.88) and 200D ($202.50) MA, RSI 39, fresh MACD bullish cross, volume 1.5x avg
+News: Huang faces closed-door House testimony today, public Senate hearing Dec 3; Nvidia overhauls export compliance — Al Jazeera, 30 Nov
+https://www.aljazeera.com/news/2026/11/30/nvidia-touts-new-export-control-as-huang-readies-for-us-congress-hearings
+Why: 5 of 8 hold signals (RSI, MACD, Buy consensus, 63% upside, Q3 rev +103% with $130B Q4 guide) vs zero sell signals; the CEO saga and export-probe hearings keep it below both MAs. Stock -28.6% in a month despite a clean beat, so governance not fundamentals is driving price.
+Stop-loss: Reassess if price falls below $140.35 (8% floor; 50D MA anchor sits above price)
+Take-profit: Consider taking profit above $248.43 (analyst mean target)
+
+──────────────────────
+
+🔵 IONQ — HOLD  [Medium Confidence]
+Price: $26.26  |  Your cost: $54.00
+P&L: -$832.20 (-51.4%)  |  Held: 160 days
+Analyst: Moderate Buy (14 analysts) | Target: $60.23 → +129.4% upside (recent range $42-$70)
+https://www.tipranks.com/news/ionq-ionq-stock-soars-23-after-earnings-but-analysts-see-75-more-upside
+Moat: Trapped-ion quantum lead + SkyWater fab vertical integration
+Trend: Below 50D ($33.47) and 200D ($40.66) MA, RSI 45, MACD bullish cross, volume normal
+News: IonQ jumps 5.4% as tech rebound lifts quantum names; new CFO starts Dec 3 — MarketBeat, 30 Nov
+https://www.marketbeat.com/instant-alerts/price-ionq-nyse-ionq-stock-jumps-54-should-you-buy-2026-11-30/
+Why: 6 of 8 hold signals and no sell triggers: Q3 revenue +336% with FY guide raised to $505-515M, and a +26.7% 5-day bounce with MACD turning up. Still in a downtrend below both MAs with $2B dilution and CFO exit weighing, so position size is the key risk.
+Stop-loss: Reassess if price falls below $24.16 (8% floor; 50D MA anchor sits above price)
+Take-profit: Consider taking profit above $60.23 (analyst mean target)
+
+──────────────────────
+
+💼 PORTFOLIO SUMMARY
+Total value:    $1,550.55
+Total P&L:      -$1,114.45 (-41.8%)
+Macro regime:   Cautious risk-on rebound — Fed in a tightening cycle with a 25bp hike priced for Dec 9, while AI/chip stocks recover after a weak November (Dow -1.8%).
+
+📅 THIS WEEK AHEAD
+- Wed 2 Dec: ADP payrolls + Salesforce earnings (AI software read)
+- Thu 3 Dec: Huang public Senate hearing on chip export controls (NVDA-specific)
+- Fri 4 Dec: November jobs report (~85K expected) — strong print firms up Dec 9 hike
+
+✅ No action needed today
