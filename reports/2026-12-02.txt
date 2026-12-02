@@ -1,0 +1,47 @@
+📊 DAILY PORTFOLIO REPORT
+Wed 2 Dec 2026 — Pre-market
+
+──────────────────────
+
+🔵 NVDA — HOLD  [Low Confidence]
+Price: $156.67  |  Your cost: $209.00
+P&L: -$261.65 (-25.0%)  |  Held: 180 days
+Analyst: Buy (44 analysts) | Target: $229.33 → +46.4% upside
+https://www.tipranks.com/stocks/nvda/forecast
+Moat: CUDA software lock-in + AI data-center dominance
+Trend: Below 50-day MA ($200.88) and 200-day MA ($202.50). RSI 39 (neutral). MACD bullish crossover. Volume 1.2x avg. +2.7% 1D, +21.5% 5D, -28.6% 1M.
+News: Up 2.7% on reports of a possible US govt stake; Huang testified to Congress on China chip controls. Reuters says an early-stage SEC accounting probe is still open — Gotrade, 1 Dec
+https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-2-2026/
+Why: 4 of 8 hold signals and 0 sell signals. Q3 beat (rev $115.8B, +103%) and the $130B Q4 guide support the thesis, but the open SEC probe and broken trend keep confidence low.
+Stop-loss: Formula gives $196.87, above today's price (stock is far below its 50-day MA). Reassess if it falls below $144.14 (8% floor).
+Take-profit: Consider taking profit above $229.33 (analyst mean target)
+
+──────────────────────
+
+🔵 IONQ — HOLD  [Medium Confidence]
+Price: $27.89  |  Your cost: $54.00
+P&L: -$783.30 (-48.4%)  |  Held: 161 days
+Analyst: Buy (14 analysts) | Target: $62.27 → +123.3% upside
+https://247wallst.com/investing/2026/11/06/ionq-beat-and-raised-can-the-quantum-stock-buck-the-tech-selloff
+Moat: Trapped-ion fidelity lead + own chip foundry (SkyWater)
+Trend: Below 50-day MA ($33.47) and 200-day MA ($40.66). RSI 45 (neutral). MACD bullish crossover. Volume normal. +6.2% 1D, +26.7% 5D, -17.2% 1M.
+News: IonQ up 6% as quantum stocks rebound; traders see $20 as the floor after a -13% November — 24/7 Wall St, 1 Dec
+https://247wallst.com/investing/2026/12/01/ionq-had-a-negative-november-but-its-up-6-today-is-20-the-forever-floor-for-ionq-stock/
+Why: 6 of 8 hold signals and 0 sell signals. Q3 revenue rose 336% and FY guidance was raised, with $3.7B pro-forma cash. Heavy dilution (share count doubled since 2024) and a downtrend remain the risks.
+Stop-loss: Formula gives $32.80, above today's price. Reassess if it falls below $25.66 (8% floor).
+Take-profit: Consider taking profit above $62.27 (analyst mean target)
+
+──────────────────────
+
+💼 PORTFOLIO SUMMARY
+Total value:    $1,620.05
+Total P&L:      -$1,044.95 (-39.2%)
+Sectors: NVDA (Semiconductors) and IONQ (Quantum Computing). No sector overlap, but both are high-beta AI/tech names.
+Macro regime:   Risk-off but stabilising. Markets are rebounding from November's AI-led selloff while hot inflation has the Fed expected to hike again in December.
+
+📅 THIS WEEK AHEAD
+- Thu 3 Dec: ISM Services PMI
+- Fri 4 Dec: November jobs report (~90k payrolls expected)
+- Wed 9 Dec: FOMC decision (hike priced in), then CPI on 10 Dec
+
+✅ No action needed today
