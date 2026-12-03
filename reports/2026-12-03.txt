@@ -1,0 +1,46 @@
+📊 DAILY PORTFOLIO REPORT
+Thu 3 Dec 2026 — Pre-market
+
+──────────────────────
+
+🔵 NVDA — HOLD  [Medium Confidence]
+Price: $151.72  |  Your cost: $209.00
+P&L: -$286.40 (-27.4%)  |  Held: 181 days
+Analyst: Buy (58 analysts) | Target: $239.11 → +57.6% upside
+https://www.investing.com/equities/nvidia-corp-consensus-estimates
+Moat: CUDA ecosystem + Rubin lead in AI data center
+Trend: Below 50-day MA ($199.47) and 200-day MA ($202.37). RSI 41.8. MACD below zero but above signal (bullish cross, recovering). Volume normal (1.1x avg). -3.2% 1D, -5.1% 5D, -23.4% 1M.
+News: Nvidia -3% after lawmakers accuse Huang of willful blindness on China chip diversion; DOJ subpoena; Senate Banking hearing today 10am ET — Investing.com, 2 Dec
+https://www.investing.com/news/stock-market-news/nvidia-shares-fall-premarket-as-lawmakers-accuse-huang-of-willful-blindness-5061086
+Why: 5 of 8 hold signals (RSI, MACD, Buy consensus, 58% upside, moat) vs 0 sell signals; Q3 FY27 revenue +103% to $115.8B at ~10x forward P/E. Below both MAs and a live China/export-license overhang (H7 fails), so confidence is medium; today's Senate testimony is the key risk.
+Stop-loss: Formula level $195.48 (50-day MA x0.98) already breached. Hard floor: reassess if price falls below $139.58 (-8%)
+Take-profit: Consider taking profit above $239.11 (analyst mean target)
+
+──────────────────────
+
+🔵 IONQ — HOLD  [Medium Confidence]
+Price: $28.79  |  Your cost: $54.00
+P&L: -$756.30 (-46.7%)  |  Held: 162 days
+Analyst: Strong Buy (14 analysts) | Target: $54.28 → +88.5% upside (several post-earnings cuts; one recent $28.80 target)
+https://stockanalysis.com/stocks/ionq/
+Moat: trapped-ion quality lead, $1.2B backlog
+Trend: Below 50-day MA ($33.22) and 200-day MA ($40.63). RSI 49.1. MACD bullish cross, histogram rising. Volume normal (0.9x avg). +3.2% 1D, +19.5% 5D, -7.2% 1M.
+News: IonQ +9% premarket to $31.38 as quantum stocks rally; FY26 revenue guide raised to $505-515M — Benzinga, 3 Dec
+https://www.benzinga.com/markets/tech/26/12/63821775/ionq-stock-is-soaring-thursday-whats-going-on-2
+Why: 6 of 8 hold signals and 0 sell signals; Q3 revenue +336% beat and guidance raised, momentum turning up from the $20 low. Still below both MAs with heavy cash burn and dilution risk, so confidence is medium.
+Stop-loss: Formula level $32.56 (50-day MA x0.98) already breached. Hard floor: reassess if price falls below $26.49 (-8%)
+Take-profit: Consider taking profit above $54.28 (analyst mean target)
+
+──────────────────────
+
+💼 PORTFOLIO SUMMARY
+Total value:    $1,622.30
+Total P&L:      -$1,042.70 (-39.1%)
+Macro regime:   Cautious risk-off: Fed in hiking cycle (25bp hike ~95% priced for 9 Dec), 10Y yield near 5% weighs on high-multiple tech despite last week's rebound.
+
+📅 THIS WEEK AHEAD
+- Thu 3 Dec: Huang Senate Banking hearing (NVDA) + ISM Services
+- Fri 4 Dec: November jobs report (est. +90K, 4.1% unemployment)
+- Wed 9 Dec: FOMC decision + dot plot (hike expected); CPI follows 10 Dec
+
+✅ No action needed today
