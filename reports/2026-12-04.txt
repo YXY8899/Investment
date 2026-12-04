@@ -1,0 +1,47 @@
+📊 DAILY PORTFOLIO REPORT
+Fri 4 Dec 2026 — Pre-market
+
+──────────────────────
+
+🔵 NVDA — HOLD  [Low Confidence]
+Price: $150.57  |  Your cost: $209.00
+P&L: -$292.15 (-28.0%)  |  Held: 182 days
+Analyst: Buy/Hold mix after Nov downgrades (61 analysts) | Pre-exit mean $328 (stale — see recent cuts) / Recent targets $174-$220 (Truist, Evercore, Bernstein, Mizuho, Nov 2026), avg ~$197 → +30.8% upside
+https://finance.yahoo.com/markets/stocks/articles/evercore-just-slashed-nvda-price-072819592.html
+Moat: CUDA ecosystem + AI data-center dominance (Q3 DC rev $107.6B, +103% total rev)
+Trend: Below 50d ($196.43) and 200d ($202.02) MA; RSI 39; MACD bullish crossover off lows; volume 1.4x avg; -27% in 1 month
+News: Pre-market -3.5% (~$145) on WSJ report OpenAI revenue stalled at $50B; follows Huang's Congress testimony admitting China chip smuggling, DOJ subpoenas — 24/7 Wall St, 4 Dec 2026
+https://247wallst.com/investing/2026/12/04/why-nvidia-stock-is-down-today-and-broadcom-oracle-and-amd-are-falling-with-it-after-a-report-that-openais-revenue-stalled-at-50-billion/
+Why: S4 trips (CEO turmoil after Huang's 12 Nov exit, congressional/DOJ probe, downgrades) and price is under both MAs, but fundamentals are intact: Q3 beat, Q4 guide $130B, ~12x forward earnings. 1 sell signal vs 5 hold signals: hold on judgement, but the trend is broken and the stop below is firm.
+Stop-loss: Reassess if price falls below $138.52 (8% floor; 50d MA anchor $192.50 is above price)
+Take-profit: Consider taking profit above $197 (avg of recent post-scandal targets — consensus mean stale)
+
+──────────────────────
+
+🔵 IONQ — HOLD  [Medium Confidence]
+Price: $34.64  |  Your cost: $54.00
+P&L: -$580.80 (-35.9%)  |  Held: 163 days
+Analyst: Buy (19 analysts) | Target: $62 → +79.0% upside
+https://www.benzinga.com/quote/IONQ/analyst-ratings
+Moat: trapped-ion QC leader, $1.2B backlog, $3.7B pro-forma cash
+Trend: Above 50d ($32.82), below 200d ($40.61); RSI 62; MACD bullish; volume 3.3x avg; +47% in 5 days
+News: +20.3% on NSA advisory urging faster post-quantum encryption migration plus India C-DAC MoU — Yahoo Finance, 3 Dec 2026
+https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-3-222937651.html
+Why: No sell signals; 7 of 9 hold signals (back above 50d MA, bullish MACD, Buy consensus, Q3 revenue +336% with FY guide raised to $505-515M). Still below 200d MA and burning cash (Q3 op loss $433M), and a 47% weekly spike can partly reverse.
+Stop-loss: Reassess if price falls below $32.16
+Take-profit: Consider taking profit above $62 (analyst mean target)
+
+──────────────────────
+
+💼 PORTFOLIO SUMMARY
+Total value:    $1,792.05
+Total P&L:      -$872.95 (-32.8%)
+Concentration: none by sector (Semiconductors vs Quantum Computing), but 100% tech/AI-linked
+Macro regime:   Risk-off tilt. Fed is tightening: a 25bp hike to 4.00-4.25% is ~99% priced for 9 Dec, with core PCE at 3.3%, and AI-capex doubts are hitting chips.
+
+📅 THIS WEEK AHEAD
+- Nov jobs report: today 4 Dec, 8:30am ET (consensus ~90K, 4.1% unemployment)
+- FOMC decision + dot plot: 9 Dec (25bp hike expected)
+- Nov CPI: 10 Dec
+
+✅ No action needed today (NVDA on watch: 1 sell signal, stop $138.52)
