@@ -1,0 +1,47 @@
+📊 DAILY PORTFOLIO REPORT
+Sat 5 Dec 2026 — Weekend run (prices = Fri 4 Dec close)
+
+──────────────────────
+
+🔵 NVDA — HOLD  [Low Confidence]
+Price: $138.81  |  Your cost: $209.00
+P&L: -$350.95 (-33.6%)  |  Held: 183 days
+Analyst: Buy (66 firms) | Target: $239.11 → +72.3% upside (Goldman reiterated Buy, $220)
+https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-nvda-dives-over-225209736.html
+Moat: CUDA ecosystem + AI accelerator leadership
+Trend: Below 50MA $194.71 and 200MA $201.77 | RSI 34.6 | MACD above signal but momentum fading | Vol 335M, 1.7x avg (high) | Fri -7.8%, 1M -30.6%
+News: Nvidia files NT 10-Q, flags material weaknesses in internal controls tied to Huang probe; prior control opinions no longer reliable — Motley Fool / SEC, 4 Dec
+https://www.fool.com/investing/2026/12/04/nvidia-just-admitted-its-financial-controls-failed-and-delayed-its-10-q-here-s-what-investors-should-do/
+Why: S4 fires (governance/accounting-controls news, plus SEC and DOJ probes) against 5 hold signals (RSI 30-70, MACD, Buy rating, 72% upside, product moat intact); Nvidia says no restatement is needed. Decision point: if the 10-Q is not filed by the Wed 9 Dec deadline or reveals a misstatement, switch to SELL.
+Stop-loss: Reassess if price falls below $137.42 (formula-capped; hard floor = 52w low $124.50)
+Take-profit: Consider taking profit above $239.11 (analyst mean target)
+
+──────────────────────
+
+🔵 IONQ — HOLD  [Medium Confidence]
+Price: $30.99  |  Your cost: $54.00
+P&L: -$690.30 (-42.6%)  |  Held: 164 days
+Analyst: Buy (16 analysts) | Target: $63.80 → +105.9% upside (approx, targets set earlier in 2026)
+https://www.benzinga.com/quote/IONQ/analyst-ratings
+Moat: Trapped-ion quantum tech lead + ~$3.5B cash
+Trend: Below 50MA $32.54 and 200MA $40.60 | RSI 54.0 | MACD bullish (above signal) | Vol 72.8M, 2.8x avg (very high) | Fri -10.5%, 5D +24.1%
+News: Quantum stocks drop ~10% on unverified rumor that OpenAI proved P=BQP; OpenAI denied it — Chip Dispatch, 4 Dec
+https://chipdispatch.com/articles/openai-denies-proving-p-bqp-as-quantum-stocks-plunge-10
+Why: 6 of 9 hold signals (RSI, MACD, Buy rating, large upside, no thesis-changing news, moat intact) and no sell signals. Friday's drop was a sector-wide reaction to a rumor that was later denied, after a ~40% rally earlier in the week.
+Stop-loss: Reassess if price falls below $30.68
+Take-profit: Consider taking profit above $63.80 (analyst mean target)
+
+──────────────────────
+
+💼 PORTFOLIO SUMMARY
+Total value:    $1,623.75
+Total P&L:      -$1,041.25 (-39.1%)
+Concentration: No shared sector (Semis vs Quantum), but both are high-beta AI/tech names
+Macro regime:   Risk-off for tech: the Fed is ~92% priced to hike 25bp on 9 Dec after hot October CPI, and AI sentiment is hit by the OpenAI revenue-miss report
+
+📅 THIS WEEK AHEAD
+- FOMC decision Wed 9 Dec, 2pm ET (25bp hike expected)
+- NVDA 10-Q extended filing deadline Wed 9 Dec
+- November CPI (date TBC, around mid-Dec)
+
+✅ No action needed today. Watch NVDA's 10-Q on 9 Dec.
