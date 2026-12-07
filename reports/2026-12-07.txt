@@ -1,0 +1,55 @@
+📊 DAILY PORTFOLIO REPORT
+Mon 7 Dec 2026 — Pre-market
+(Prices = Friday 4 Dec close)
+
+──────────────────────
+
+🔴 NVDA — SELL  [Low Confidence]
+Price: $138.81  |  Your cost: $209.00
+P&L: -$350.95 (-33.6%)  |  Held: 185 days
+Analyst: Mostly Buy, but targets being cut. Old average ~$300 is out of date. Latest: Citi $190 (cut from $240, Dec) → +36.9% upside; Lynx $135
+https://coincentral.com/nvidia-nvda-stock-citi-slashes-target-20-as-governance-fears-grow/
+Moat: CUDA software lock-in, leader in AI chips
+Trend: Falling. Well below its 50-day average ($194.71) and 200-day average ($201.77). RSI 34.6 (weak, close to "oversold"). MACD still negative but starting to turn up. Volume ~1.8x normal (heavy selling). -7.8% Friday, -30.6% in 1 month.
+News: Nvidia board is investigating CEO Jensen Huang and ex-sales chief Puri (possible export-control and policy breaches); quarterly SEC filing (10-Q) delayed, internal-control weakness flagged — Bloomberg, 4 Dec
+https://www.bloomberg.com/news/articles/2026-12-04/nvidia-board-probing-huang-ex-sales-leader-puri-for-violations
+Why: The business is still strong (last quarter sales $115.8B beat forecasts), but the leadership probe and late filing are a serious unresolved risk, and the price trend is clearly down. One sell signal (major negative news) plus 5 of 8 hold signals = a borderline call; consider trimming, or at least wait for the delayed filing (due ~Wed 9 Dec) before adding.
+Stop-loss: If you keep it, reassess below $124.50 (52-week low)
+Take-profit: If you keep it, ~$190 (latest Citi target)
+
+──────────────────────
+
+🔵 IONQ — HOLD  [Medium Confidence]
+Price: $30.99  |  Your cost: $54.00
+P&L: -$690.30 (-42.6%)  |  Held: 166 days
+Analyst: Strong Buy (14 analysts) | Target: $54.28 → +75.2% upside
+https://beinsure.com/news/ionq-stock-price-forecast-wall-street-sees-upside/
+Moat: Leading trapped-ion quantum computer maker, big cash pile
+Trend: Bouncing back. Just below 50-day average ($32.54), below 200-day ($40.60). RSI 54 (neutral). MACD turned positive (upward momentum). Volume ~3x normal. +24.1% for the week but -10.5% Friday.
+News: IonQ jumps ~20% on India C-DAC quantum partnership and NSA quantum-security push; Friday gave some back — Yahoo Finance, 4 Dec
+https://finance.yahoo.com/markets/stocks/articles/why-ionq-stock-surged-week-171644182.html
+Why: 6 of 8 hold signals and no sell signals. Sales grew 336% last quarter and beat forecasts, analysts see big upside, but the company still loses money and the stock swings wildly.
+Stop-loss: Reassess if price falls below $31.89 (just under 50-day average) — price is already slightly below this, so watch closely
+Take-profit: Consider taking profit above $54.28 (analyst mean target, about your break-even)
+
+──────────────────────
+
+💼 PORTFOLIO SUMMARY
+Total value:    $1,623.75
+Total P&L:      -$1,041.25 (-39.1%)
+Macro regime:   Risk-off for tech — inflation is running near 3.7-3.8% and the Fed is widely expected to RAISE interest rates this week, which usually hurts growth stocks.
+
+📅 THIS WEEK AHEAD
+- Wed 9 Dec: Fed interest-rate decision (2pm ET) — a 0.25% hike expected
+- Wed 9 Dec (approx): Nvidia's extended deadline to file its delayed quarterly report
+- Thu 10 Dec: November CPI inflation report (8:30am ET)
+
+🚨 Action needed: NVDA (low-confidence sell — review before Wed)
+
+📖 Plain-English guide
+- 50/200-day average: the average price over the last 50/200 trading days. Below it = stock is in a downtrend.
+- RSI: 0-100 momentum score. Under 30 = sold off heavily, over 70 = overheated.
+- MACD: a trend gauge. "Turning up" = selling pressure easing.
+- Stop-loss: price where you should rethink holding, to limit losses.
+- Take-profit: price where selling some to lock in gains makes sense.
+- 10-Q: the quarterly financial report companies must file with US regulators.
