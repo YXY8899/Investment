@@ -1,0 +1,50 @@
+📊 DAILY PORTFOLIO REPORT
+Wed 9 Dec 2026 — Pre-market (prices = Tue 8 Dec close)
+
+──────────────────────
+
+🔴 NVDA — SELL  [Medium Confidence]
+Price: $129.86  |  Your cost: $209.00
+P&L: -$395.70 (-37.9%)  |  Held: 187 days
+Analyst: Buy (63 analysts) | Target: $239 → +84% upside (stale — recent cuts: Citi $190, UBS $170, Baird $154, Dec 2026)
+https://www.tipranks.com/news/nvidia-stock-nvda-falls-on-delay-in-10-q-filing-citi-and-baird-slash-price-targets
+Moat: CUDA software lock-in + #1 AI chip maker (record $115.8B quarter, +103% yearly)
+Trend: Far below its 50-day ($191) and 200-day ($201) averages, RSI 31.5 (close to "oversold"), MACD just turned down, volume above normal. Down 17% in 5 days, 5 losing days in a row.
+News: Nvidia delays quarterly report (10-Q) as board investigates CEO Jensen Huang; company admits "material weakness" in internal controls — Reuters, 4-8 Dec
+https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47F1F2:0-nvidia-delays-10-q-filing-as-board-investigates-ceo-jensen-huang/
+Why: The business is still booming, but the problem now is trust in management — a late official filing, an investigation into the CEO, a credit-rating warning from S&P and questioning by Congress. 2 sell signals (serious bad news + a 17% fall in 5 days) vs only 3 of 8 hold signals; consider selling or trimming, and if you keep it, watch for the 10-Q filing.
+Stop-loss: N/A (SELL) — if holding, reassess below $124.50 (1-year low)
+Take-profit: N/A (SELL)
+
+──────────────────────
+
+🔵 IONQ — HOLD  [Medium Confidence]
+Price: $31.05  |  Your cost: $54.00
+P&L: -$688.50 (-42.5%)  |  Held: 168 days
+Analyst: Moderate Buy (MarketBeat consensus) | Target: $60.23 → +94% upside
+https://www.defenseworld.net/2026/12/07/ionq-inc-nyseionq-stock-has-consensus-price-target-of-60-23.html
+Moat: Leading trapped-ion quantum computer tech + $1.2B order backlog
+Trend: Just under its 50-day average ($32.0), well below 200-day ($40.6), RSI 54 (healthy), MACD turning up, volume above normal. Up 11% in 5 days.
+News: Canaccord starts coverage at Buy, $50 target; Needham repeats Buy $48 after first quantum platform sale — MarketBeat, 8-9 Dec
+https://www.marketbeat.com/instant-alerts/analyst-ionq-nyse-ionq-coverage-initiated-by-analysts-at-canaccord-genuity-group-2026-12-09/
+Why: No sell signals — sales tripled last quarter ($173.8M) and the company raised its yearly forecast, and analysts keep backing it. 6 of 8 hold signals, but it is still a very bumpy stock trading far below your cost, so a recovery could take time.
+Stop-loss: Reassess if price falls below $30.74
+Take-profit: Consider taking profit above $60.23 (analyst mean target)
+
+──────────────────────
+
+💼 PORTFOLIO SUMMARY
+Total value:    $1,580.80
+Total P&L:      -$1,084.20 (-40.7%)
+Concentration: No shared sector (NVDA = chips, IONQ = quantum computing), but both are high-risk tech.
+Macro regime:   Cautious / risk-off — the Fed (US central bank) is expected to RAISE interest rates today after weak jobs data, which usually hurts growth stocks like these.
+
+📅 THIS WEEK AHEAD
+- Wed 9 Dec, 2pm ET (3am Thu SGT): Fed interest-rate decision, likely +0.25%
+- Thu 10 Dec: November inflation (CPI) report; Broadcom (AI chip peer) earnings Wed night
+- Fri 11 Dec: US government funding deadline — possible shutdown could delay data
+
+🚨 Action needed: NVDA
+
+ℹ️ Simple terms: "Moving average" = the stock's average price over 50 or 200 days. RSI = a 0-100 speed meter; under 30 means sold very hard, over 70 means bought very hard. MACD = a trend-direction signal. "Stop-loss" = the price where you should rethink holding.
+Prices: Yahoo Finance, cross-checked with Gotrade/Motley Fool reports. Not financial advice.
