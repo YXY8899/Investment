@@ -1,0 +1,64 @@
+📊 DAILY PORTFOLIO REPORT
+Thu 10 Dec 2026 — Pre-market
+(Prices = Wed 9 Dec close, Yahoo Finance)
+
+──────────────────────
+
+🔴 NVDA — SELL  [Medium Confidence]
+Price: $132.82  |  Your cost: $209.00
+P&L: -$380.90 (-36.4%)  |  Held: 188 days
+Analyst: Buy (65 analysts) | Target: $235.63 → +77.4% upside
+https://stockanalysis.com/stocks/nvda/forecast/
+Moat: CUDA software lock-in + ~90% of AI data-centre chips
+Trend: Far below 50-day avg ($188.96) and 200-day avg ($200.87). RSI 33.7 (weak). MACD negative. Volume 1.3x normal. -17% in 5 days, -30% in a month; near 1-year low ($124.50).
+News: Delayed 10-Q filed — reveals weak internal accounting controls, a federal grand jury subpoena and possible material export-control fines — Investing.com, 9 Dec
+https://www.investing.com/news/analyst-ratings/nvidia-stock-rating-reiterated-by-raymond-james-amid-filing-risks-93CH-5078629
+Why: 2 sell signals - serious company-specific bad news (CEO Huang resigned 12 Nov amid scandal, legal probe, accounting-control problems) and a 17% fall in 5 days with no rebound. Sales still boom (+103%), but the legal/leadership risk can't yet be measured.
+Stop-loss: N/A (SELL) - if you choose to keep it, exit below $122 (breaks 1-year low)
+Take-profit: N/A (SELL)
+⚠️ Today: Huang testifies to House Intelligence Committee
+
+──────────────────────
+
+🔵 IONQ — HOLD  [High Confidence]
+Price: $32.17  |  Your cost: $54.00
+P&L: -$654.90 (-40.4%)  |  Held: 169 days
+Analyst: Strong Buy (14 analysts) | Target: $54.28 → +68.7% upside
+https://beinsure.com/news/ionq-stock-price-forecast-wall-street-sees-upside/
+Moat: Trapped-ion quantum tech lead + $1.2B order backlog
+Trend: Just above 50-day average ($31.75), still below 200-day average ($40.60). RSI 56 (healthy middle). MACD positive (momentum turning up). Volume 1.2x normal. Up 11% in 5 days.
+News: NSA urges move to quantum-safe encryption; IonQ wins UK (£12.9M) and Utah deals — Motley Fool, 6-7 Dec
+https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-ionq-rises-following-quantum-computer-deals/
+Why: 7 of 8 hold signals and zero sell signals. Q3 beat estimates, revenue +336%, 2026 guidance raised to $505-515M, $3.7B cash; still loses money on an operating basis, so expect big swings.
+Stop-loss: Reassess if price falls below $31.12 (very close - just under the 50-day average)
+Take-profit: Consider taking profit above $54.28 (analyst mean target)
+
+──────────────────────
+
+💼 PORTFOLIO SUMMARY
+Total value:    $1,629.20
+Total P&L:      -$1,035.80 (-38.9%)
+Sectors: NVDA = Semiconductors, IONQ = Quantum Computing (no 2 holdings share a sector, but both are high-risk tech)
+Macro regime:   Cautious / leaning risk-off for growth stocks - the Fed RAISED rates 0.25% yesterday to 4.00-4.25% (2nd hike of 2026) and signals 2 more hikes in 2027.
+
+📅 THIS WEEK AHEAD
+- Thu 10 Dec: November CPI inflation + weekly jobless claims (8:30am ET) - hot inflation = more rate-hike fear
+- Thu 10 Dec: Ex-CEO Jensen Huang before House Intelligence Committee - NVDA headline risk
+- Rest of week: markets digest the Fed hike and 2027 rate outlook
+
+🚨 Action needed: NVDA
+
+──────────────────────
+📖 PLAIN-ENGLISH GUIDE
+- SELL / HOLD: the model's suggestion to exit or keep a stock. Not a guarantee - your call.
+- P&L: how much you are up (+) or down (-) vs what you paid.
+- Analyst target: the average price Wall Street analysts expect in about 12 months.
+- 50-day / 200-day average: the stock's average price over ~2.5 months / ~10 months. Price below both = downtrend.
+- RSI: speed of recent moves, 0-100. Under 30 = sold off hard, over 70 = overheated.
+- MACD: momentum gauge. Positive = buyers gaining, negative = sellers in control.
+- Stop-loss: a price where you should rethink and limit further losses.
+- Take-profit: a price where cashing in some gains makes sense.
+- 10-Q: a required quarterly financial report to regulators; filing it late is a red flag.
+- Rate hike: the Fed making borrowing pricier - usually bad for growth/tech stocks.
+
+════════════════════════════════════════
