@@ -1,0 +1,56 @@
+📊 DAILY PORTFOLIO REPORT
+Fri 11 Dec 2026 — Pre-market
+(Prices = Thu 10 Dec close, Yahoo Finance, cross-checked with news reports)
+
+──────────────────────
+🔴 NVDA — SELL  [Medium Confidence]
+Price: $125.57  |  Your cost: $209.00
+P&L: -$417.15 (-39.9%)  |  Held: 189 days
+Analyst: Buy (most analysts still say buy, many cutting) | Avg target: ~$237 → +89% upside. Recent cuts: Citi $190, Baird $200 (downgraded to Hold), Argus $175
+https://finance.yahoo.com/markets/stocks/articles/why-nvidia-stock-downgraded-hold-211754136.html
+Moat: Still the dominant AI-chip maker (CUDA software lock-in); sales up 103% last quarter
+Trend: Weak. Price far below its 50-day ($187) and 200-day ($201) averages. Momentum (RSI 31) near "oversold". MACD falling. Trading volume 1.3x normal = heavy selling. Down 17% in 5 days, 26% in a month
+News: Late quarterly filing reveals broken internal money controls, plus SEC, Justice Dept and Commerce probes and possible big export-rule fines (China chip diversion) — SEC filing / StockAnalysis, 9-10 Dec
+https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/
+Why: Two sell signals fired — serious new legal/governance news tied to CEO Jensen Huang, and a 17% company-specific drop in 5 days. The business is still booming, but the risk picture just got worse and the trend shows no bottom yet.
+Stop-loss: N/A (SELL). If you choose to keep it, exit below $115.52 (-8%)
+Take-profit: Analyst avg target ~$237 (far away)
+Earnings: next report ~late Feb 2027 (not within 30 days)
+
+──────────────────────
+🔵 IONQ — HOLD  [Medium Confidence]
+Price: $30.02  |  Your cost: $54.00
+P&L: -$719.40 (-44.4%)  |  Held: 170 days
+Analyst: Strong Buy / Moderate Buy (~10-15 analysts) | Target: $54.28 → +81% upside
+https://www.marketbeat.com/stocks/NYSE/IONQ/forecast/
+Moat: Trapped-ion quantum tech leader; $1.2B order backlog, ~$3.7B cash
+Trend: Mixed. Just below 50-day avg ($31.48), well below 200-day ($40.59). RSI 51 = neutral. MACD positive (improving). Volume normal
+News: IonQ falls 6.7% as quantum stocks slide after Fed rate hike and inflation data — Gotrade, 10 Dec
+https://www.heygotrade.com/en/news/ionq-ionq-stock-news-december-11-2026/
+Why: 6 of 8 hold signals; the 13% 5-day drop only gives back a one-day 20% spike on 3 Dec and was driven by the market-wide selloff, not company news. Sales guidance was raised to $505-515M and the cash pile is large, so the story is intact.
+Stop-loss: Reassess if price falls below $29.72
+Take-profit: Consider taking profit above $54.28 (analyst mean target)
+──────────────────────
+
+💼 PORTFOLIO SUMMARY
+Total value:    $1,528.45
+Total P&L:      -$1,136.55 (-42.6%)
+Note: both holdings are high-risk tech growth stocks (AI chips + quantum) — they tend to fall together on rate fears.
+Macro regime:   Risk-off. The Fed RAISED rates on 9 Dec to 4.00-4.25% and hinted at more hikes in 2027; November inflation 3.7%; the S&P 500 fell ~2.9% and Nasdaq ~3% on 10 Dec, led by tech. Higher rates usually hurt growth stocks most.
+
+📅 THIS WEEK AHEAD
+- Tue 15 Dec: Producer prices (PPI) — another inflation reading
+- Wed 16 Dec: November retail sales + flash business surveys (PMIs)
+- Fri 18 Dec: Quarterly options expiry ("triple witching") — often choppy trading
+
+🚨 Action needed: NVDA
+
+📖 PLAIN-ENGLISH GUIDE
+- HOLD = keep it. SELL = the rules suggest getting out.
+- P&L = how much you are up or down on paper (you only lock it in when you sell).
+- 50/200-day average = the typical price over the last ~2.5 / ~10 months. Below them = downtrend.
+- RSI = speed of recent moves, 0-100. Under 30 = sold very hard; over 70 = bought very hard.
+- MACD = trend-direction gauge; "falling" means the downtrend is gaining strength.
+- Stop-loss = a price where you'd cut losses. Take-profit = a price where you'd cash in.
+- Analyst target = where Wall Street thinks the price could be in ~12 months (often wrong).
+This is an automated rules-based report, not personal financial advice.
