@@ -1,0 +1,51 @@
+📊 DAILY PORTFOLIO REPORT
+Sat 12 Dec 2026 — Weekend review (markets closed, prices = Fri 11 Dec close)
+
+──────────────────────
+
+🔴 NVDA — SELL  [Medium Confidence]
+Price: $127.53  |  Your cost: $209.00
+P&L: -$407.35 (-39.0%)  |  Held: 190 days
+Analyst: Buy (consensus target ~$226, stale) | Recent cuts: Citi $190, Baird $154, Rosenblatt $250 (Dec) → ~+49% to $190
+https://www.tipranks.com/news/nvidia-stock-nvda-falls-on-delay-in-10-q-filing-citi-and-baird-slash-price-targets
+Moat: CUDA software + AI chip leadership (sales still +103% a year)
+Trend: Below 50-day ($184.84) and 200-day ($200.23) averages. RSI 32.6 (near oversold). MACD bearish. Volume high (1.3x normal). -8.1% in 5 days, -27% in a month.
+News: Delayed 10-Q reveals SEC, DOJ and Commerce probes (Megaspeed chip smuggling), internal-control weaknesses — CNBC, 9 Dec
+https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html
+Why: 2 sell signals — serious legal/governance news (S4) and an 8% company-specific drop in 5 days (S6). The business is still growing fast, but price trend is broken and the legal risk has no end date yet.
+Stop-loss: N/A (SELL verdict)
+Take-profit: N/A (SELL verdict)
+In plain words: The company is earning record money, but it is under government investigation and the stock keeps falling. The rules say cut or reduce. If you would rather hold, accept it may drop more before it recovers.
+
+──────────────────────
+
+🔵 IONQ — HOLD  [Medium Confidence]
+Price: $29.00  |  Your cost: $54.00
+P&L: -$750.00 (-46.3%)  |  Held: 171 days
+Analyst: Strong Buy (15 analysts) | Target: $53.99 → +86.2% upside
+https://stockanalysis.com/stocks/ionq/forecast/
+Moat: Trapped-ion quantum tech lead, $1.2B order backlog
+Trend: Below 50-day ($31.18) and 200-day ($40.53) averages. RSI 49 (neutral). MACD bullish. Volume normal. -6.4% in 5 days.
+News: Canaccord starts coverage at Buy, $50 target; stock still down 17% on the week — 24/7 Wall St, 11 Dec
+https://247wallst.com/investing/2026/12/11/ionq-falls-4-and-is-down-17-in-a-week-despite-a-new-buy-rating-from-canaccord-and-ibms-push-to-make-quantum-mainstream/
+Why: 6 of 8 hold signals and no sell signals — analysts are positive and momentum is turning up. But price sits below both long-term averages, so this is a recovery hold, not a strong one.
+Stop-loss: Reassess if price falls below $28.71
+Take-profit: Consider taking profit above $53.99 (analyst mean target)
+In plain words: Down a lot from your buy price, but experts expect a rebound and nothing new has gone wrong. Hold, but rethink if it closes under $28.71.
+
+──────────────────────
+
+💼 PORTFOLIO SUMMARY
+Total value:    $1,507.65
+Total P&L:      -$1,157.35 (-43.4%)
+Sectors: NVDA = Semiconductors, IONQ = Quantum Computing (no overlap, but both are high-risk tech)
+Macro regime:   Risk-off — the Fed raised rates 0.25% to 4.00-4.25% on 9 Dec, the S&P 500 fell 3.2% last week and the 10-year yield is near 4.9%. Plain words: borrowing got pricier, so investors are dumping risky tech.
+
+📅 THIS WEEK AHEAD
+- Mon 15 Dec: US PPI wholesale inflation (may be delayed if government funding lapses)
+- Tue 16 Dec: US retail sales (shows if shoppers are still spending)
+- Wed 17 Dec: ECB rate decision (Europe's central bank)
+
+🚨 Action needed: NVDA
+
+════════════════════════════════════════
